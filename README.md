@@ -12,12 +12,12 @@ The application demonstrates asynchronous data handling, API integration, and re
 
 ### Loading State
 <p align="center">
-  <img src="screenshots/Loading State.png" width="300" alt="Weather loading state">
+  <img src="screenshots/Loading.png" width="500" alt="Weather loading state">
 </p>
 
 ### Weather Data
 <p align="center">
-  <img src="screenshots/cairo.png" width="300" alt="Weather data screen">
+  <img src="screenshots/weather_data.png" width="500" alt="Weather data screen">
 </p>
 
 ---
