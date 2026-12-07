@@ -8,7 +8,7 @@ The application demonstrates asynchronous data handling, API integration, and re
 
 ---
 
-## 📱 Screenshots
+##  Screenshots
 
 ### Loading State
 <p align="center">
@@ -22,7 +22,7 @@ The application demonstrates asynchronous data handling, API integration, and re
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Live Weather Data:** Fetches current temperature and wind speed from Open-Meteo.
 - **Multiple Cities:** Choose between Cairo, Amman, Riyadh, Dubai, and London.
@@ -35,7 +35,7 @@ The application demonstrates asynchronous data handling, API integration, and re
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -47,7 +47,7 @@ The application demonstrates asynchronous data handling, API integration, and re
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 lib/
@@ -103,7 +103,7 @@ Open-Meteo API
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 
@@ -138,7 +138,7 @@ flutter run
 
 ---
 
-## 🧠 Learning Outcomes
+##  Learning Outcomes
 
 This project demonstrates practical implementation of:
 
@@ -155,7 +155,7 @@ This project demonstrates practical implementation of:
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 Run the widget tests using:
 
@@ -171,6 +171,6 @@ flutter analyze
 
 ---
 
-## 📄 License
+## License
 
 This project was developed for educational purposes as part of a Flutter and Riverpod learning task.
