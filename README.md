@@ -1,62 +1,176 @@
-# Weather Now — Flutter + Dio + Riverpod
+# 🌤️ Weather Now
 
-A simple weather app that loads live weather from the free Open-Meteo API.
+### Real-Time Weather Application | Flutter · Dio · Riverpod
 
-## Features
+A simple and interactive weather application built with Flutter, using the **Open-Meteo API** to retrieve real-time weather information for different cities.
 
-- Live temperature and wind speed
-- Cairo, Amman, Riyadh, Dubai, and London
-- Riverpod `FutureProvider` and `NotifierProvider`
-- Loading, data, and error states
-- Refresh and Try again actions
-- Temperature-based weather icon
+The application demonstrates asynchronous data handling, API integration, and reactive state management using Riverpod.
 
-## Run the app
+---
 
-If you have Flutter installed:
+## 📱 Screenshots
 
-```bash
-flutter pub get
-flutter run
-```
+### Loading State
+<p align="center">
+  <img src="screenshots/Loading State.png" width="300" alt="Weather loading state">
+</p>
 
-If this folder does not contain generated platform folders (`android/`, `ios/`, etc.), create them once from this directory:
+### Weather Data
+<p align="center">
+  <img src="screenshots/cairo.png" width="300" alt="Weather data screen">
+</p>
 
-```bash
-flutter create .
-flutter pub get
-flutter run
-```
+---
 
-## Project structure
+## ✨ Features
+
+- **Live Weather Data:** Fetches current temperature and wind speed from Open-Meteo.
+- **Multiple Cities:** Choose between Cairo, Amman, Riyadh, Dubai, and London.
+- **Reactive Updates:** Weather information reloads automatically when the selected city changes.
+- **Loading State:** Displays a loading indicator while fetching data.
+- **Error Handling:** Shows a friendly error message when a request fails.
+- **Refresh:** Reloads the current weather information.
+- **Retry:** Allows users to retry failed requests.
+- **Dynamic Weather Icons:** Displays different icons based on temperature.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform UI development |
+| Dart | Programming language |
+| Riverpod | State management |
+| Dio | HTTP requests and API integration |
+| Open-Meteo API | Weather data source |
+
+---
+
+## 🏗️ Project Structure
 
 ```text
 lib/
+│
 ├── main.dart
+│
 ├── models/
-│   ├── city.dart
-│   └── weather.dart
-├── providers/
-│   ├── city_provider.dart
-│   ├── dio_provider.dart
-│   └── weather_provider.dart
+│   ├── weather.dart
+│   └── city.dart
+│
 ├── repo/
 │   └── weather_repo.dart
+│
+├── providers/
+│   ├── dio_provider.dart
+│   ├── weather_provider.dart
+│   └── city_provider.dart
+│
 └── screens/
     └── weather_screen.dart
 ```
 
-## GitHub submission
+---
 
-Create a **public** repository on GitHub, then run these commands in the project folder:
+## 🌐 API Integration
 
-```bash
-git init
-git add .
-git commit -m "Build weather app with Dio and Riverpod"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+This project uses the free **Open-Meteo Forecast API** without requiring an API key.
+
+**API Endpoint:**
+
+https://api.open-meteo.com/v1/forecast
+
+The application requests:
+
+- `temperature_2m`: Current temperature in Celsius.
+- `wind_speed_10m`: Current wind speed.
+
+Latitude and longitude are passed as query parameters depending on the selected city.
+
+**Data Flow:**
+
+```text
+Open-Meteo API
+      ↓
+   Dio Client
+      ↓
+  WeatherRepo
+      ↓
+  Riverpod Providers
+      ↓
+  Weather Screen
 ```
 
-Replace the remote URL with your repository URL. Submit that GitHub repository link and two screenshots: one while the loading indicator is visible and one showing the loaded weather data.
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+- Internet connection
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Rana369-Tarek/weather-riverpod-app.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd weather-riverpod-app
+```
+
+### 3. Install dependencies
+
+```bash
+flutter pub get
+```
+
+### 4. Run the application
+
+```bash
+flutter run
+```
+
+---
+
+## 🧠 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+- Creating and using Flutter models.
+- Parsing JSON responses from REST APIs.
+- Making HTTP GET requests using Dio.
+- Separating API logic using the Repository Pattern.
+- Creating and consuming Riverpod Providers.
+- Managing asynchronous operations with `FutureProvider`.
+- Managing application state using `NotifierProvider`.
+- Handling loading, data, and error states.
+- Using `ref.watch` for reactive updates.
+- Refreshing asynchronous providers using `ref.invalidate`.
+
+---
+
+## 🧪 Testing
+
+Run the widget tests using:
+
+```bash
+flutter test
+```
+
+Check code quality using:
+
+```bash
+flutter analyze
+```
+
+---
+
+## 📄 License
+
+This project was developed for educational purposes as part of a Flutter and Riverpod learning task.
